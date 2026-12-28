@@ -1,4 +1,4 @@
-<h2 align="center">Hi, I'm Shaurya Pratap Singh 👋</h2>
+<!-- <h2 align="center">Hi, I'm Shaurya Pratap Singh 👋</h2>
 <p align="center">
   <a align="middle" href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?&font=IBM+Plex+Sans&color=F72EE2&size=25&&center=true&vCenter=true&lines=Welcome+to+my+GitHub+Profile!;CSE-DS+Student;Always+Learning+%26+Building" /></a>
 </p>
@@ -88,4 +88,4 @@ I'm a Computer Science & Data Science student passionate about building projects
 
 <h3 align="center">💡 "Consistency beats motivation."</h3>
 
-<p align="center"> ⭐ Thanks for visiting my profile! </p>
+<p align="center"> ⭐ Thanks for visiting my profile! </p> -->
